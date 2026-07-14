@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Разработка сайтов, мобильных приложений и IT-консалтинг. Современные решения для вашего бизнеса.">
+  <title>Klima Digital — IT-услуги и разработка</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="bg-glow bg-glow--1"></div>
+  <div class="bg-glow bg-glow--2"></div>
+  <div class="bg-grid"></div>
+
+  <header class="header">
+    <nav class="nav container">
+      <a href="#" class="logo">
+        <span class="logo-icon" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="2" y="2" width="28" height="28" rx="8" stroke="currentColor" stroke-width="2"/>
+            <path d="M10 16L14 20L22 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        Klima Digital
+      </a>
+      <button class="nav-toggle" aria-label="Открыть меню" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="#services">Услуги</a></li>
+        <li><a href="#about">О нас</a></li>
+        <li><a href="#process">Процесс</a></li>
+        <li><a href="#contact" class="nav-cta">Связаться</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <div class="badge">
+            <span class="badge-dot"></span>
+            Принимаем новые проекты
+          </div>
+          <h1>
+            IT-решения,<br>
+            которые <span class="gradient-text">растут</span><br>
+            вместе с бизнесом
+          </h1>
+          <p class="hero-subtitle">
+            Разрабатываем сайты, приложения и автоматизируем процессы.
+            От идеи до запуска — быстро, прозрачно и с фокусом на результат.
+          </p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn--primary">Обсудить проект</a>
+            <a href="#services" class="btn btn--ghost">Наши услуги</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat">
+              <span class="stat-value">50+</span>
+              <span class="stat-label">проектов</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat">
+              <span class="stat-value">5 лет</span>
+              <span class="stat-label">на рынке</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat">
+              <span class="stat-value">24/7</span>
+              <span class="stat-label">поддержка</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="code-window">
+            <div class="code-window-header">
+              <span class="dot dot--red"></span>
+              <span class="dot dot--yellow"></span>
+              <span class="dot dot--green"></span>
+              <span class="code-window-title">project.ts</span>
+            </div>
+            <pre class="code-window-body"><code><span class="code-keyword">const</span> <span class="code-var">project</span> = {
+  <span class="code-prop">client</span>: <span class="code-string">"ваш бизнес"</span>,
+  <span class="code-prop">stack</span>: [<span class="code-string">"React"</span>, <span class="code-string">"Node"</span>, <span class="code-string">"Cloud"</span>],
+  <span class="code-prop">deadline</span>: <span class="code-string">"в срок"</span>,
+  <span class="code-prop">quality</span>: <span class="code-number">100</span>,
+  <span class="code-prop">support</span>: <span class="code-bool">true</span>
+};
+
+<span class="code-keyword">await</span> <span class="code-fn">klimaDigital</span>.<span class="code-fn">launch</span>(project);
+<span class="code-comment">// → Результат готов 🚀</span></code></pre>
+          </div>
+          <div class="floating-card floating-card--1">
+            <span class="floating-icon">⚡</span>
+            <div>
+              <strong>Быстрый старт</strong>
+              <span>MVP за 2–4 недели</span>
+            </div>
+          </div>
+          <div class="floating-card floating-card--2">
+            <span class="floating-icon">🛡️</span>
+            <div>
+              <strong>Безопасность</strong>
+              <span>Защита данных</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="services">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Услуги</span>
+          <h2>Что мы делаем</h2>
+          <p>Полный цикл разработки — от проектирования до поддержки после запуска</p>
+        </div>
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <rect x="2" y="3" width="20" height="14" rx="2"/>
+                <path d="M8 21h8M12 17v4"/>
+              </svg>
+            </div>
+            <h3>Веб-разработка</h3>
+            <p>Корпоративные сайты, лендинги, интернет-магазины и веб-приложения с современным UX.</p>
+            <ul class="service-tags">
+              <li>React / Next.js</li>
+              <li>Адаптив</li>
+              <li>SEO</li>
+            </ul>
+          </article>
+          <article class="service-card service-card--featured">
+            <div class="service-badge">Популярно</div>
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <rect x="5" y="2" width="14" height="20" rx="2"/>
+                <path d="M12 18h.01"/>
+              </svg>
+            </div>
+            <h3>Мобильные приложения</h3>
+            <p>Нативные и кроссплатформенные приложения для iOS и Android под ваши задачи.</p>
+            <ul class="service-tags">
+              <li>React Native</li>
+              <li>Flutter</li>
+              <li>API</li>
+            </ul>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                <path d="M2 17l10 5 10-5M2 12l10 5 10-5"/>
+              </svg>
+            </div>
+            <h3>Backend & API</h3>
+            <p>Надёжные серверные решения, интеграции с CRM, платёжными системами и внешними сервисами.</p>
+            <ul class="service-tags">
+              <li>Node.js</li>
+              <li>PostgreSQL</li>
+              <li>REST / GraphQL</li>
+            </ul>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M18 10h-1.26A8 8 0 109 20h9a5 5 0 000-10z"/>
+              </svg>
+            </div>
+            <h3>Облако & DevOps</h3>
+            <p>Развёртывание, CI/CD, мониторинг и масштабирование инфраструктуры в облаке.</p>
+            <ul class="service-tags">
+              <li>AWS / GCP</li>
+              <li>Docker</li>
+              <li>Kubernetes</li>
+            </ul>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/>
+              </svg>
+            </div>
+            <h3>UI/UX дизайн</h3>
+            <p>Прототипы, дизайн-системы и интерфейсы, которые конвертируют посетителей в клиентов.</p>
+            <ul class="service-tags">
+              <li>Figma</li>
+              <li>Прототипы</li>
+              <li>Анимации</li>
+            </ul>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                <path d="M12 8v4l3 3"/>
+              </svg>
+            </div>
+            <h3>Техподдержка</h3>
+            <p>Сопровождение проектов, исправление ошибок, обновления и развитие функционала.</p>
+            <ul class="service-tags">
+              <li>SLA</li>
+              <li>Мониторинг</li>
+              <li>Аудит</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div class="container about-inner">
+        <div class="about-content">
+          <span class="section-tag">О нас</span>
+          <h2>Почему выбирают нас</h2>
+          <p class="about-lead">
+            Мы — команда инженеров и дизайнеров, которая превращает технические задачи
+            в понятные бизнес-результаты. Без лишней бюрократии и с полной прозрачностью на каждом этапе.
+          </p>
+          <ul class="about-list">
+            <li>
+              <span class="about-check">✓</span>
+              <div>
+                <strong>Фиксированные сроки</strong>
+                <span>Чёткий план и регулярные отчёты о прогрессе</span>
+              </div>
+            </li>
+            <li>
+              <span class="about-check">✓</span>
+              <div>
+                <strong>Прозрачная стоимость</strong>
+                <span>Оценка до старта, без скрытых платежей</span>
+              </div>
+            </li>
+            <li>
+              <span class="about-check">✓</span>
+              <div>
+                <strong>Код, который живёт</strong>
+                <span>Чистая архитектура и документация для масштабирования</span>
+              </div>
+            </li>
+            <li>
+              <span class="about-check">✓</span>
+              <div>
+                <strong>Партнёрский подход</strong>
+                <span>Думаем о вашем продукте, а не только о ТЗ</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <div class="about-metrics">
+          <div class="metric-card">
+            <span class="metric-value">98%</span>
+            <span class="metric-label">клиентов возвращаются</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-value">14 дн</span>
+            <span class="metric-label">средний срок MVP</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-value">3+</span>
+            <span class="metric-label">года гарантии на код</span>
+          </div>
+          <div class="metric-card metric-card--accent">
+            <span class="metric-icon">💬</span>
+            <span class="metric-label">Бесплатная консультация 30 мин</span>
+            <a href="#contact" class="metric-link">Записаться →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="process" class="process">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Процесс</span>
+          <h2>Как мы работаем</h2>
+          <p>Простой и понятный путь от первого звонка до запуска</p>
+        </div>
+        <div class="process-steps">
+          <div class="process-step">
+            <span class="process-num">01</span>
+            <h3>Знакомство</h3>
+            <p>Обсуждаем задачу, цели и бюджет. Бесплатная консультация 30 минут.</p>
+          </div>
+          <div class="process-connector" aria-hidden="true"></div>
+          <div class="process-step">
+            <span class="process-num">02</span>
+            <h3>Проектирование</h3>
+            <p>Составляем ТЗ, прототип и план. Фиксируем сроки и стоимость.</p>
+          </div>
+          <div class="process-connector" aria-hidden="true"></div>
+          <div class="process-step">
+            <span class="process-num">03</span>
+            <h3>Разработка</h3>
+            <p>Итеративная работа со спринтами. Демо каждые 1–2 недели.</p>
+          </div>
+          <div class="process-connector" aria-hidden="true"></div>
+          <div class="process-step">
+            <span class="process-num">04</span>
+            <h3>Запуск</h3>
+            <p>Тестирование, деплой и передача проекта. Обучение вашей команды.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="tech">
+      <div class="container">
+        <p class="tech-label">Технологии, с которыми работаем</p>
+        <div class="tech-marquee">
+          <div class="tech-track">
+            <span>TypeScript</span>
+            <span>React</span>
+            <span>Next.js</span>
+            <span>Node.js</span>
+            <span>Python</span>
+            <span>PostgreSQL</span>
+            <span>MongoDB</span>
+            <span>Docker</span>
+            <span>AWS</span>
+            <span>Figma</span>
+            <span>Flutter</span>
+            <span>GraphQL</span>
+            <span>TypeScript</span>
+            <span>React</span>
+            <span>Next.js</span>
+            <span>Node.js</span>
+            <span>Python</span>
+            <span>PostgreSQL</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="container contact-inner">
+        <div class="contact-info">
+          <span class="section-tag">Контакты</span>
+          <h2>Готовы обсудить проект?</h2>
+          <p>Оставьте заявку — ответим в течение 2 часов в рабочее время.</p>
+          <div class="contact-details">
+            <a href="mailto:mihailklimovskoj9@gmail.com" class="contact-item">
+              <span class="contact-item-icon">✉️</span>
+              mihailklimovskoj9@gmail.com
+            </a>
+            <a href="tel:+79225360396" class="contact-item">
+              <span class="contact-item-icon">📞</span>
+              +7 (922) 536-03-96
+            </a>
+            <span class="contact-item">
+              <span class="contact-item-icon">📍</span>
+              Тюмень · Удалённо
+            </span>
+          </div>
+        </div>
+        <form class="contact-form" action="#" method="post">
+          <div class="form-row">
+            <label class="form-field">
+              <span>Имя</span>
+              <input type="text" name="name" placeholder="Как к вам обращаться?" required>
+            </label>
+            <label class="form-field">
+              <span>Email</span>
+              <input type="email" name="email" placeholder="you@company.com" required>
+            </label>
+          </div>
+          <label class="form-field">
+            <span>Услуга</span>
+            <select name="service">
+              <option value="">Выберите услугу</option>
+              <option value="web">Веб-разработка</option>
+              <option value="mobile">Мобильное приложение</option>
+              <option value="backend">Backend & API</option>
+              <option value="design">UI/UX дизайн</option>
+              <option value="other">Другое</option>
+            </select>
+          </label>
+          <label class="form-field">
+            <span>Сообщение</span>
+            <textarea name="message" rows="4" placeholder="Расскажите о проекте..." required></textarea>
+          </label>
+          <button type="submit" class="btn btn--primary btn--full">Отправить заявку</button>
+          <p class="form-note">Нажимая кнопку, вы соглашаетесь на обработку персональных данных</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#" class="logo logo--small">Klima Digital</a>
+      <p>&copy; 2026 Klima Digital. IT-услуги и разработка.</p>
+      <div class="footer-links">
+        <a href="#services">Услуги</a>
+        <a href="#about">О нас</a>
+        <a href="#contact">Контакты</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.querySelector('.nav-toggle');
+    const navLinks = document.querySelector('.nav-links');
+
+    toggle.addEventListener('click', () => {
+      const open = navLinks.classList.toggle('nav-links--open');
+      toggle.setAttribute('aria-expanded', open);
+    });
+
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('nav-links--open');
+        toggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    document.querySelector('.contact-form').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const form = e.target;
+      const btn = form.querySelector('button[type="submit"]');
+      const original = btn.textContent;
+
+      const data = Object.fromEntries(new FormData(form));
+      btn.disabled = true;
+      btn.textContent = 'Отправка...';
+
+      try {
+        const res = await fetch('/api/submit', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(data),
+        });
+
+        if (!res.ok) throw new Error('Ошибка сервера');
+
+        btn.textContent = 'Заявка отправлена ✓';
+        form.reset();
+        setTimeout(() => {
+          btn.textContent = original;
+          btn.disabled = false;
+        }, 3000);
+      } catch {
+        btn.textContent = 'Ошибка отправки';
+        setTimeout(() => {
+          btn.textContent = original;
+          btn.disabled = false;
+        }, 3000);
+      }
+    });
+  </script>
+</body>
+</html>
